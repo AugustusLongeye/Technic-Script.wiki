@@ -1,4 +1,4 @@
-#Config Options
+# Config Options
 
 Everything in this is configurable, from the location of all the folders to the log level. That's about all, really. Everything is a bit much. You can edit the config.txt file any way you like, the # symbol is a comment and the program will ignore anything written after one. You can add options, but they'll be ignored, and if you  remove or don't fill an option it'll break and tell you off.
 
@@ -12,7 +12,7 @@ All options are also checked to not contain any of the following illegal charact
 
     ;*?<>|()\"\'
 
-##Paths
+## Paths
 
 There are 4 main paths we're worried about:
 * server_dir - This is the directory where the server runs from, home to server.jar
@@ -22,7 +22,7 @@ There are 4 main paths we're worried about:
 
 Any of these can be set to what you want, but they must follow a few rules. Paths can contain spaces, as each line is parsed as a single argument. All paths must point to a valid location, if the folder (or folders) don't exist they will be created. If the script cannot create a folder it'll tell you.
 
-##Names
+## Names
 
 We can name everything!
 * pack_name - Usually the name of your server, but can be anything. This is what we'll name the .zip.
@@ -39,7 +39,7 @@ So, in general the logger runs in normal mode, which means it'll log in real-tim
 
 With the log location you'll generally be running it to screen, with the log just prompting you where it's at. If you're doing anything with debug it's highly recommended to use file as it does put out about 200 lines of information for my test packs. The log file is not changeable, it'll create a file in the same folder as the logger.py file named "log-" with a long string of numbers that correspond to the date/time the script ran. You can open and view the log file, nothing about your computer is saved, but it's great for me.
 
-#Flags
+# Flags
 
 The script can be run with optional flags in one of two ways.
 
@@ -58,7 +58,7 @@ For a more permanent approach you can append flags to the bottom of the config.t
 
 This will apply these options every time the program is run. Obviously changing names isn't very useful when you've got options for that, but any implemented flag will work.
 
-##List of Flags
+## List of Flags
 * --no-backup - skips the backup step completely.
 * --s / --q / --n / --v / --d - these set the log level to be silent, quiet, normal, verbose or debug, respectively.
 * --dump - when the program finishes it will create a dump of the program's state. This is done automatically when there's an error, but this'll force it to happen regardless.
